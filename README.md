@@ -90,7 +90,7 @@ These are the technologies, libraries and tools I am learning and working with.<
 
 <tr>
 <td align="center" width="110">
-<img src="https://techstack-generator.vercel.app/mysql-icon.svg" width="50"/><br>MySQL
+<img src="My-sql (1).png" width="60"/><br>MySQL
 </td>
 <td align="center" width="110">
 <img src="https://skillicons.dev/icons?i=flask" width="50"/><br>Flask
